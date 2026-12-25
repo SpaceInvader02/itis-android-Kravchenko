@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">Книги</string>
+
+    <string name="onboarding_title_1">Список книг</string>
+    <string name="onboarding_description_1">На главном экране отображаются 20 книг.</string>
+    <string name="onboarding_image_description_1">Кресло у окна и книжный шкаф</string>
+
+    <string name="onboarding_title_2">Данные книги</string>
+    <string name="onboarding_description_2">У каждой книги есть ID, название и дата издания.</string>
+    <string name="onboarding_image_description_2">Книжный шкаф и книга</string>
+
+    <string name="onboarding_title_3">Сортировка</string>
+    <string name="onboarding_description_3">Нажмите кнопку сортировки, чтобы изменить порядок книг.</string>
+    <string name="onboarding_image_description_3">Книги, разложенные по стопкам</string>
+
+    <string name="onboarding_title_4">Способы сортировки</string>
+    <string name="onboarding_description_4">По алфавиту, по ID и по дате — сначала новые.</string>
+    <string name="onboarding_image_description_4">Полки с книгами и часы</string>
+
+    <string name="onboarding_title_5">Сохранение настроек</string>
+    <string name="onboarding_description_5">Выбранная сортировка сохраняется после перезапуска приложения.</string>
+    <string name="onboarding_image_description_5">Кресло с раскрытой книгой и значок галочки</string>
+
+    <string name="onboarding_back">Назад</string>
+    <string name="onboarding_next">Вперёд</string>
+    <string name="onboarding_finish">Завершить</string>
+    <string name="onboarding_progress_description">Шаг %1$d из %2$d</string>
+
+    <string name="library_title">Список</string>
+    <string name="current_sort">Сортировка: %1$s</string>
+    <string name="sort_fab_description">Изменить сортировку</string>
+    <string name="book_id_badge">#%1$d</string>
+    <string name="book_id_description">ID книги: %1$d</string>
+    <string name="book_published">Издано: %1$s</string>
+
+    <string name="sort_sheet_title">Сортировка</string>
+    <string name="sort_alphabetical">По алфавиту</string>
+    <string name="sort_id">По ID</string>
+    <string name="sort_date_desc">По дате (сначала новые)</string>
+
+    <string name="book_1">Мастер и Маргарита</string>
+    <string name="book_2">Преступление и наказание</string>
+    <string name="book_3">Война и мир</string>
+    <string name="book_4">Евгений Онегин</string>
+    <string name="book_5">Мёртвые души</string>
+    <string name="book_6">Отцы и дети</string>
+    <string name="book_7">Анна Каренина</string>
+    <string name="book_8">Тихий Дон</string>
+    <string name="book_9">Доктор Живаго</string>
+    <string name="book_10">Собачье сердце</string>
+    <string name="book_11">Двенадцать стульев</string>
+    <string name="book_12">Золотой телёнок</string>
+    <string name="book_13">А зори здесь тихие…</string>
+    <string name="book_14">Сто лет одиночества</string>
+    <string name="book_15">Маленький принц</string>
+    <string name="book_16">Гарри Поттер и философский камень</string>
+    <string name="book_17">Властелин колец: Братство Кольца</string>
+    <string name="book_18">Убить пересмешника</string>
+    <string name="book_19">Братья Карамазовы</string>
+    <string name="book_20">Герой нашего времени</string>
+</resources>
